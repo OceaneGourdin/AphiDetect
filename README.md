@@ -15,6 +15,13 @@
 *   **Deep Learning Detection:** Utilizes a state-of-the-art **YOLO26l** (Ultralytics) model to detect and classify the pea aphid (*Acyrthosiphon pisum*) into two developmental stages: "Adult" and "Larva". Fine-tuning is performed on 512x512-pixel tiles.
 *   **Inference on POV:** Post-processing with **Non-Maximum Merging (NMM)** to accurately resolve overlapping predictions and dense spatial aggregations of aphid colonies without duplicate counts.
 *   **Explainable AI (XAI):** Integrates **HiResCAM** to ensure the neural network relies on authentic morphological features aligned with expert biological reasoning.
+
+<p align="center">
+  <img src="docs/HiResCam-YOLO26l.png" alt="YOLO26l HiResCAM" width="750"/>
+  <br>
+  <em>Figure 2: HiResCAM on fine-tuned YOLO26l model.</em>
+</p>
+
 *   **Whole-Plant Quantification**: Leverages multi-view 360° image series (18 views per plant) aggregated via **Leave-One-Out** (LOO) calibrated **mathematical estimator** to accurately estimate the total aphid population.
 *   **Spatial Distribution Analysis**: Evaluates insect spatialization and colonization patterns across different plant organs and canopy levels (tiers).
 
