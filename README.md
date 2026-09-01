@@ -1,1 +1,24 @@
-# AphiDetect
+# AphiDetect 🌱🪲
+
+**AphiDetect** is an open-source, low-cost, and reproducible digital phenotyping framework designed to automate the non-destructive quantification and classification of aphids on legumes under controlled conditions. This pipeline then enables a more detailed study of legume-aphid interactions, notably through fitness quantification or behavioral analysis.
+
+## 🚀 Key Features
+
+*   **DIY 360° Phenotyping Booth:** A custom-built, low-cost aluminum profile photography booth utilizing a Foldio360 rotating turntable, LED panels, and a Canon EOS R7 camera. Capture of 360° image sequences (4640 × 6960 pixels) taken every 20°.
+*   **Deep Learning Detection:** Utilizes a state-of-the-art **YOLO26l** (Ultralytics) model to detect and classify the pea aphid (*Acyrthosiphon pisum*) into two developmental stages: "Adult" and "Larva". Fine-tuning is performed on 512x512-pixel tiles.
+*   **Inference on POV:** Post-processing with **Non-Maximum Merging (NMM)** to accurately resolve overlapping predictions and dense spatial aggregations of aphid colonies without duplicate counts.
+*   **Explainable AI (XAI):** Integrates **HiResCAM** to ensure the neural network relies on authentic morphological features aligned with expert biological reasoning.
+*   **Whole-Plant Quantification**: Leverages multi-view 360° image series (18 views per plant) aggregated via **Leave-One-Out** (LOO) calibrated **mathematical estimator** to accurately estimate the total aphid population.
+*   **Spatial Distribution Analysis**: Evaluates insect spatialization and colonization patterns across different plant organs and canopy levels (tiers).
+
+## 📊 Dataset
+
+The YOLO26l model was fine-tuned on a comprehensive dataset of 1,021 images annotated via CVAT (Computer Vision Annotation Tool). Active learning was employed to streamline the labeling of 14,165 larvae and 1,044 adult annotations.
+
+
+## ✍️ Authors & Citation
+
+**Océane Gourdin** (Corresponding Author) - *INRAE, IGEPP / LIFAT, University of Tours*
+With contributions from Stéphane Jumel, Théo Fabien, Maïwenn Le Floch, Nicolas Labroche, Emmanuel Doumard, Marc Galland, and Nicolas Parisey.
+
+If you use AphiDetect in your research, please cite our associated publication: ...
