@@ -5,6 +5,13 @@
 ## 🚀 Key Features
 
 *   **DIY 360° Phenotyping Booth:** A custom-built, low-cost aluminum profile photography booth utilizing a Foldio360 rotating turntable, LED panels, and a Canon EOS R7 camera. Capture of 360° image sequences (4640 × 6960 pixels) taken every 20°.
+
+<p align="center">
+  <img src="docs/phenotyping-booth.png" alt="AphiDetect DIY Phenotyping Booth" width="750"/>
+  <br>
+  <em>Figure 1: Custom-built 360° phenotyping booth with an example of a point of view .</em>
+</p>
+
 *   **Deep Learning Detection:** Utilizes a state-of-the-art **YOLO26l** (Ultralytics) model to detect and classify the pea aphid (*Acyrthosiphon pisum*) into two developmental stages: "Adult" and "Larva". Fine-tuning is performed on 512x512-pixel tiles.
 *   **Inference on POV:** Post-processing with **Non-Maximum Merging (NMM)** to accurately resolve overlapping predictions and dense spatial aggregations of aphid colonies without duplicate counts.
 *   **Explainable AI (XAI):** Integrates **HiResCAM** to ensure the neural network relies on authentic morphological features aligned with expert biological reasoning.
