@@ -1,6 +1,6 @@
 # Whole-Plant Aphid Counting via Leave-One-Out Calibration
 
-This folder contains the method used to estimate the **total number of aphids on a whole plant** from per-tile YOLO26l detection counts (see the [fine-tuning folder](../1-YOLO26l-Fine-Tuning) of this repository), and to validate that estimate against manual ground-truth counts using a **Leave-One-Out (LOO)** cross-validation strategy.
+This folder contains the method used to estimate the **total number of aphids on a whole plant** from per-tile YOLO26l detection counts (see the [fine-tuning folder](../1-YOLO26l) of this repository), and to validate that estimate against manual ground-truth counts using a **Leave-One-Out (LOO)** cross-validation strategy.
 
 ## Rationale
 
