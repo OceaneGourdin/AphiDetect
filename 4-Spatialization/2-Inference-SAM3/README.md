@@ -1,7 +1,7 @@
 # SAM3-Based Plant / Leaves / Stem Segmentation
 
 ## Overview
-This notebook performs zero-shot semantic segmentation on plant images using **SAM3** (Segment Anything Model 3) driven by **text prompts**, with no bounding boxes or manual annotation required. For each image it produces three binary masks:
+This notebook (`1-inference_SAM3_plant_leaves_stem.ipynb`) performs zero-shot semantic segmentation on plant images using **SAM3** (Segment Anything Model 3) driven by **text prompts**, with no bounding boxes or manual annotation required. For each image it produces three binary masks:
 
 1.  **Plant**: obtained directly from SAM3 using the text prompt `"plant"`.
 2.  **Leaves**: obtained directly from SAM3 using the text prompt `"leaves"`, then expanded with a morphological dilation to close small gaps left along the leaf edges.
@@ -29,17 +29,31 @@ pip install numpy Pillow scipy matplotlib torch
 
 This is a Jupyter notebook, not a command-line script: the parameters below are set directly in the notebook cells and must be edited before running.
 
-### 1. Set the SAM3 assets path
-In the initialization cell, point `bpe_path` to your local copy of SAM3's BPE vocabulary file:
-```python
-bpe_path = "/path/to/sam3/sam3/assets/bpe_simple_vocab_16e6.txt.gz"
+### 1. Organize your data
+
+```plaintext
+Project_Folder/
+├── 1-inference_SAM3_plant_leaves_stem.ipynb   # The notebook
+└── example/
+    ├── assets/
+    │   └── bpe_simple_vocab_16e6.txt.gz        # SAM3 BPE vocabulary file
+    ├── images/
+    │   ├── image1.jpg
+    │   └── image2.png
+    └── results/                                # Results will be generated here
 ```
 
-### 2. Configure input/output and dilation
+### 2. Set the SAM3 assets path
+In the initialization cell, point `bpe_path` to your local copy of SAM3's BPE vocabulary file:
+```python
+bpe_path = "/path/to/example/assets/bpe_simple_vocab_16e6.txt.gz"
+```
+
+### 3. Configure input/output and dilation
 
 ```python
-input_dir = "/path/to/your/images"
-output_base_dir = "/path/to/results"
+input_dir = "/path/to/example/images"
+output_base_dir = "/path/to/example/results"
 
 # Number of dilation iterations applied to the leaves mask.
 # Increase if the mask still misses edges, decrease if it over-expands.
@@ -48,7 +62,7 @@ dilation_iterations = 13
 
 Input images are read from `input_dir` (`.jpg`/`.jpeg`/`.png`, case-insensitive).
 
-### 3. Run the notebook
+### 4. Run the notebook
 
 Run all cells in order:
 1.  **Imports** - loads PyTorch, SAM3, and helper functions.
