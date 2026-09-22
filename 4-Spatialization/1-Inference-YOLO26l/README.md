@@ -10,8 +10,6 @@ This folder provides a pipeline for object detection on high-resolution images (
 ## Installation
 
 ```bash
-git clone https://forge.inrae.fr/demecologie/aphileg-1-phenotyping.git
-cd aphileg-1-phenotyping/3-Analyses/Pipeline-sam3-plant-leaves-stem/1-Inference-YOLO11l
 pip install opencv-python numpy pillow ultralytics
 ```
 
