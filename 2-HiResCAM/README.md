@@ -1,6 +1,6 @@
 # HiResCAM for the Fine-Tuned YOLO26l Aphid Detector
 
-This folder contains the code used to generate **HiResCAM** saliency maps for the YOLO26l model fine-tuned to detect aphids (`Adult` / `Larva`, see the [fine-tuning folder](../1-YOLO26l-Fine-Tuning) of this repository). HiResCAM highlights the image regions that most influenced a given detection, which is used here to visualize the fine morphological structures the model relies on to distinguish adults from larvae.
+This folder contains the code used to generate **HiResCAM** saliency maps for the YOLO26l model fine-tuned to detect aphids (`Adult` / `Larva`, see the [fine-tuning folder](../1-YOLO26l) of this repository). HiResCAM highlights the image regions that most influenced a given detection, which is used here to visualize the fine morphological structures the model relies on to distinguish adults from larvae.
 
 ## Contents
 
