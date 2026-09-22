@@ -23,13 +23,13 @@ Only the input images and the model weights need to exist beforehand — the out
 
 ```plaintext
 Project_Folder/
-├── 1-Inference-on-POV.py                   # The main script
-├── YOLO26l-P123.pt         # Your model weights
+├── 1-Inference-on-POV.py    # The main script
+├── YOLO26l-P123.pt          # Your model weights
 └── example/
     ├── images/
     │   ├── image1.jpg
     │   └── image2.png
-    └── annotations/                        # Results will be generated here
+    └── annotations/         # Results will be generated here
 ```
 
 ### 2. Run the analysis
@@ -60,6 +60,12 @@ python 1-Inference-on-POV.py -i example/images -o example/annotations -m YOLO26l
 ```
 
 The script tiles each image, runs YOLO inference on every tile, merges overlapping detections back into full-image coordinates, and cleans up all intermediate tiles/predictions automatically (a temporary working folder is created under the output directory during processing and removed at the end).
+
+**Fixed algorithm parameters** (not exposed as CLI arguments — edit the script directly if you need to change them):
+- YOLO detection confidence threshold: `0.25`
+- Non-Max Merging (NMM) IoU threshold: `0.3`
+- Inclusion ratio threshold (small box fully inside a bigger one): `0.7`
+- Coverage threshold used when merging overlapping boxes: `0.3`
 
 ### 3. Output Format
 
