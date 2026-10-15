@@ -81,7 +81,7 @@ python hirescam_yolo26.py \
 The script prints a human-readable class name for logging purposes, using the following mapping:
 
 ```python
-class_names = {0: "Adult", 1: "Larva"}
+class_names = {0: "Larva", 1: "Adult"}
 ```
 
 Double-check that this mapping matches the class order defined in your dataset's `data.yaml` before interpreting the printed labels or the output filenames.
