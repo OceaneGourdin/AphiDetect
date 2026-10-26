@@ -14,6 +14,13 @@
 
 *   **Deep Learning Detection:** Utilizes a state-of-the-art **YOLO26l** (Ultralytics) model to detect and classify the pea aphid (*Acyrthosiphon pisum*) into two developmental stages: "Adult" and "Larva". Fine-tuning is performed on 512x512-pixel tiles.
 *   **Inference on POV:** Post-processing with **Non-Maximum Merging (NMM)** to accurately resolve overlapping predictions and dense spatial aggregations of aphid colonies without duplicate counts.
+
+<p align="center">
+  <img src="docs/POV-YOLO26l-Inference.png" alt="YOLO26l Inference on POV" width="750"/>
+  <br>
+  <em>Figure 3: Example of aphid detection (larvae and adults) on a plant using the YOLO26l model.</em>
+</p>
+
 *   **Explainable AI (XAI):** Integrates **HiResCAM** to ensure the neural network relies on authentic morphological features aligned with expert biological reasoning.
 
 <p align="center">
