@@ -30,12 +30,19 @@
 </p>
 
 *   **Whole-Plant Quantification**: Leverages multi-view 360° image series (18 views per plant) aggregated via **Leave-One-Out** (LOO) calibrated **mathematical estimator** to accurately estimate the total aphid population.
+
+<p align="center">
+  <img src="docs/Whole-plant-counting.png" alt="Whole plant counting" width="750"/>
+  <br>
+  <em>Figure 4: Predicted versus ground truth aphid counts on whole plants evaluated using Leave-One-Out cross-validation.</em>
+</p>
+
 *   **Spatial Distribution Analysis**: Evaluates insect spatialization and colonization patterns across different plant organs and canopy levels (tiers).
 
 <p align="center">
   <img src="docs/SAM3-YOLO26l-Inference-POV.png" alt="SAM3 YOLO26l POV Inference" width="750"/>
   <br>
-  <em>Figure 4: Combined SAM3–YOLO26l approach for plant organ segmentation and aphid detection.</em>
+  <em>Figure 5: Combined SAM3–YOLO26l approach for plant organ segmentation and aphid detection.</em>
 </p>
 
 
