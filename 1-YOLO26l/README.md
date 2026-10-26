@@ -124,7 +124,7 @@ python 2-Inference-on-POV.py \
 
 ### Output format
 
-For each input image, a file `final_annotations_<image_name>.txt` is produced, with one detection per line:
+For each input image, a file `final_annotations_bounding_boxes_<image_name>.txt` is produced, with one detection per line:
 
 ```
 <class_name> <confidence> <x1> <y1> <x2> <y2>
